@@ -1,0 +1,12 @@
+{
+  "name": "M-TRACE",
+  "short_name": "M-TRACE",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#B91C1C",
+  "description": "Malawi Tracking, Regulatory and Courier Ecosystem frontend prototype.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": []
+}
